@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início – Grupo Cronos</title>
+  <link id="estilo-tema" rel="stylesheet" href="style.css">
+  <script src="tema.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-logo-wrap">
+      <img src="img/cronos.png" alt="Cronos" class="header-logo" width="600" height="200">
+    </div>
+    <h1>Website Pessoal – Grupo Cronos</h1>
+    <button id="btn-tema" onclick="alternarTema()" style="margin-bottom: 10px; padding: 6px 14px; background: #2c3e66; color: white; border: none; border-radius: 20px; cursor: pointer; font-weight: bold;">🌓 Alternar Layout</button>
+    <nav>
+        <li><a href="index.html">Início</a></li>
+      <ul>
+        <li class="has-sub">
+          <a href="#">Sobre ▾</a>
+          <ul class="submenu">
+            <li><a href="sobre-pedro.html">Pedro</a></li>
+            <li><a href="sobre-rafael.html">Rafael</a></li>
+            <li><a href="sobre-bruno.html">Bruno</a></li>
+            <li><a href="sobre-nichollas.html">Nichollas</a></li>
+          </ul>
+        </li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="novidades.html">Novidades</a></li>
+        <li><a href="contato.html">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <h2>Bem-vindos ao nosso site!</h2>
+      <p>Este é o espaço onde apresentamos nossos perfis, projetos e objetivos na área de tecnologia. Somos um grupo de estudantes unidos pela paixão por tecnologia, inovação e por projetos práticos, como o antivírus Cronos.</p>
+    </section>
+
+    <section id="integrantes">
+      <h2>Conheça o Grupo</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="img/pedro.jpg" alt="Foto de Pedro">
+          <h3>Pedro Lima de Moraes</h3>
+          <p>19 anos. Tecnologia, esportes e idiomas.</p>
+          <a href="sobre-pedro.html">Ver perfil →</a>
+        </article>
+        <article class="card">
+          <img src="img/rafael.jpg" alt="Foto de Rafael">
+          <h3>Rafael Uehara Nahas</h3>
+          <p>18 anos. Segurança da informação e vôlei.</p>
+          <a href="sobre-rafael.html">Ver perfil →</a>
+        </article>
+        <article class="card">
+          <img src="img/bruno.jpg" alt="Foto de Bruno">
+          <h3>Bruno Ribeiro</h3>
+          <p>19 anos. Linux, sistemas operacionais e arte.</p>
+          <a href="sobre-bruno.html">Ver perfil →</a>
+        </article>
+        <article class="card">
+          <img src="img/nichollas.jpg" alt="Foto de Nichollas">
+          <h3>Nichollas</h3>
+          <p>17 anos. Programação HTML e Java.</p>
+          <a href="sobre-nichollas.html">Ver perfil →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Grupo Cronos</p>
+  </footer>
+</body>
+</html>
