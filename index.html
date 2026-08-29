@@ -1,77 +1,81 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Início – Grupo Cronos</title>
-  <link id="estilo-tema" rel="stylesheet" href="style.css">
-  <script src="tema.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronos Antivirus – Início</title>
+    <link id="theme-stylesheet" rel="stylesheet" href="style-vertical.css">
+    <script defer src="theme-toggle.js"></script>
 </head>
 <body>
-  <header>
-    <div class="header-logo-wrap">
-      <img src="img/cronos.png" alt="Cronos" class="header-logo" width="600" height="200">
+    <div class="page-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <img class="logo-icon" src="img/cronos.png" alt="Logo do Cronos Antivirus">
+                <div>
+                    <h1>Cronos Antivirus</h1>
+                    <p>Proteção rápida, segura e confiável</p>
+                </div>
+            </div>
+
+            <nav>
+                <button id="toggle-nav-style-btn" type="button" class="toggle-style-btn">Mudar navegação</button>
+                <ul>
+                    <li><a href="index.html" class="ativo">Início</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="produtos.php">Produtos</a></li>
+                    <li><a href="novidades.php">Novidades</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                &copy; 2026 <span>Cronos Antivirus</span><br>Todos os direitos reservados
+            </div>
+        </aside>
+
+        <div class="content-area">
+            <main>
+                <section class="hero">
+                    <h2>Bem-vindo ao Cronos Antivirus</h2>
+                    <p>
+                        O Cronos é um software antivírus desenvolvido para manter seu computador protegido contra
+                        vírus, malwares, ransomwares e outras ameaças digitais modernas. Com uma interface simples
+                        e um motor de varredura eficiente, o Cronos garante segurança sem comprometer o desempenho
+                        do seu sistema.
+                    </p>
+                    <p>
+                        Disponível para Windows, Linux e macOS. Baixe agora e mantenha sua segurança em primeiro lugar.
+                    </p>
+                </section>
+
+                <h2 class="section-title">Por que escolher o <span>Cronos</span>?</h2>
+
+                <div class="cards">
+                    <article class="card">
+                        <h3>Varredura Rápida</h3>
+                        <p>Análise completa do sistema em minutos, detectando ameaças em tempo real sem travar o computador.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Proteção em Tempo Real</h3>
+                        <p>Monitoramento contínuo de processos e arquivos para bloquear ameaças antes que causem dano.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Atualizações Automáticas</h3>
+                        <p>Base de dados de vírus atualizada diariamente para garantir proteção contra as ameaças mais recentes.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Baixo Consumo</h3>
+                        <p>Desenvolvido para rodar em segundo plano sem impacto significativo na performance da máquina.</p>
+                    </article>
+                </div>
+            </main>
+
+            <footer>
+                <p>&copy; 2026 <span>Cronos Antivirus</span> – Todos os direitos reservados</p>
+            </footer>
+        </div>
     </div>
-    <h1>Website Pessoal – Grupo Cronos</h1>
-    <button id="btn-tema" onclick="alternarTema()" style="margin-bottom: 10px; padding: 6px 14px; background: #2c3e66; color: white; border: none; border-radius: 20px; cursor: pointer; font-weight: bold;">🌓 Alternar Layout</button>
-    <nav>
-        <li><a href="index.html">Início</a></li>
-      <ul>
-        <li class="has-sub">
-          <a href="#">Sobre ▾</a>
-          <ul class="submenu">
-            <li><a href="sobre-pedro.html">Pedro</a></li>
-            <li><a href="sobre-rafael.html">Rafael</a></li>
-            <li><a href="sobre-bruno.html">Bruno</a></li>
-            <li><a href="sobre-nichollas.html">Nichollas</a></li>
-          </ul>
-        </li>
-        <li><a href="portfolio.html">Portfólio</a></li>
-        <li><a href="novidades.html">Novidades</a></li>
-        <li><a href="contato.html">Contato</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <section id="home">
-      <h2>Bem-vindos ao nosso site!</h2>
-      <p>Este é o espaço onde apresentamos nossos perfis, projetos e objetivos na área de tecnologia. Somos um grupo de estudantes unidos pela paixão por tecnologia, inovação e por projetos práticos, como o antivírus Cronos.</p>
-    </section>
-
-    <section id="integrantes">
-      <h2>Conheça o Grupo</h2>
-      <div class="cards">
-        <article class="card">
-          <img src="img/pedro.jpg" alt="Foto de Pedro">
-          <h3>Pedro Lima de Moraes</h3>
-          <p>19 anos. Tecnologia, esportes e idiomas.</p>
-          <a href="sobre-pedro.html">Ver perfil →</a>
-        </article>
-        <article class="card">
-          <img src="img/rafael.jpg" alt="Foto de Rafael">
-          <h3>Rafael Uehara Nahas</h3>
-          <p>18 anos. Segurança da informação e vôlei.</p>
-          <a href="sobre-rafael.html">Ver perfil →</a>
-        </article>
-        <article class="card">
-          <img src="img/bruno.jpg" alt="Foto de Bruno">
-          <h3>Bruno Ribeiro</h3>
-          <p>19 anos. Linux, sistemas operacionais e arte.</p>
-          <a href="sobre-bruno.html">Ver perfil →</a>
-        </article>
-        <article class="card">
-          <img src="img/nichollas.jpg" alt="Foto de Nichollas">
-          <h3>Nichollas</h3>
-          <p>17 anos. Programação HTML e Java.</p>
-          <a href="sobre-nichollas.html">Ver perfil →</a>
-        </article>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Grupo Cronos</p>
-  </footer>
 </body>
 </html>
